@@ -36,7 +36,7 @@
 
 * **リプレイ**: 技の調整が変わるため、MOD を更新すると、透、ゲンハを使った前のリプレイは正しく再生できなくなります。
 * **ほかの MOD**: `Update3.pac` や `dinput8.dll` を使うほかの MOD とは、いっしょに使えません（同じ名前のファイルを上書きしてしまうため）。
-* **セーブ**: `dinput8.dll` は、ゲームがセーブするときに、増やした機体の枠の分をセーブの末尾に書き足します。MOD を外したゲームでも、同じセーブをそのまま読めます。ただし MOD なしで一度セーブすると、書き足した分（増やした枠の機体の成績・装備）は消えます。v3.0.0 の透とゲンハは元からある枠を使っているので、この影響はありません。
+* **セーブ**: `dinput8.dll` は、ゲームがセーブするときに、増やした機体の枠の分をセーブの末尾に書き足します。MOD を外して遊ぶときは、入れる前にバックアップしておいたセーブに戻してください。
 
 ### `dinput8.dll` を自分でビルドする
 
@@ -96,7 +96,7 @@ Replace the 3 files in your game folder with the ones from the new zip. This is 
 
 * **Replays**: moves get retuned, so after you update the mod, older replays that use Tooru or Genha will not play back correctly.
 * **Other mods**: it cannot be used together with another mod that also uses `Update3.pac` or `dinput8.dll` (the files would overwrite each other).
-* **Saves**: when the game saves, `dinput8.dll` appends the data for the extra mech slots to the end of the save. The game without the mod still reads the same save. If you save once without the mod, though, the appended data (records and loadouts of mechs in the extra slots) is lost. Tooru and Genha in v3.0.0 use existing slots, so they are not affected.
+* **Saves**: when the game saves, `dinput8.dll` appends the data for the extra mech slots to the end of the save. To play without the mod, go back to the save you backed up before installing.
 
 ### Building `dinput8.dll` yourself
 
