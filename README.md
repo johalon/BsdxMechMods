@@ -10,10 +10,11 @@ An unofficial mod that makes Tooru and Genha from BFE playable in BSX. **English
 ### 注意
 
 > [!WARNING]
-> * **入れる前に、セーブデータをフォルダごとバックアップしてください**（下の「導入方法」の 1）。
-> * MOD を更新すると、透、ゲンハを使ったリプレイは正しく再生できなくなります。
-> * `Update3.pac` や `dinput8.dll` を使うほかの MOD とは、いっしょに使えません。
-> * ウイルス対策ソフトが `dinput8.dll` を止めることがあります。中身は [BsdxModKit](https://github.com/johalon/BsdxModKit) で公開しています。
+> **セーブのバックアップ**: 入れる前に、セーブデータをフォルダごと別の場所にコピーしてください（下の「導入方法」の 1）。
+>
+> **`dinput8.dll` について**: この MOD には、ゲームの起動時にいっしょに読み込まれるプログラム（`dinput8.dll`）が入っています。
+> * **一般的なリスク**: こうした DLL は、ゲームと同じ権限で何でも実行できます。悪意のある人が作った DLL なら、ファイルを消したり情報を盗んだりもできてしまいます。出どころの分からない DLL は入れないのが基本です。ウイルス対策ソフトが、正体の分からない DLL として止めることもあります。
+> * **この MOD での確かめ方**: `dinput8.dll` のソースコードはすべて [BsdxModKit](https://github.com/johalon/BsdxModKit) で公開しています。不安な人は、ソースコードで何をしているかを確かめてください（することは、メモリの上での exe の書き換え、ゲームがセーブするときの追記、ゲームのフォルダへのログの書き込みだけです。通信や、ほかのプログラムの起動はしません）。ダウンロードしたファイルが本物かどうかは、[導入ガイド](install.md#チェックサムsha-256) の SHA-256 と比べて確かめられます。ソースから自分でビルドしたものを使うこともできます。
 
 ### 導入方法
 
@@ -43,10 +44,11 @@ An unofficial mod that makes Tooru and Genha from BFE playable in BSX. **English
 ### Warnings
 
 > [!WARNING]
-> * **Back up your whole save folder before installing** (step 1 below).
-> * After you update the mod, replays that use Tooru or Genha will not play back correctly.
-> * It cannot be used together with another mod that also uses `Update3.pac` or `dinput8.dll`.
-> * Some antivirus software may block `dinput8.dll`. Its source code is public in [BsdxModKit](https://github.com/johalon/BsdxModKit).
+> **Back up your saves**: before installing, copy your whole save folder to somewhere else (step 1 below).
+>
+> **About `dinput8.dll`**: this mod includes a program, `dinput8.dll`, that the game loads when it starts.
+> * **General risk**: a DLL like this can do anything the game can. A malicious one could delete files or steal information, so as a rule, don't install DLLs from unknown sources. Antivirus software may also block it as an unknown DLL.
+> * **How to check this one**: the full source code of `dinput8.dll` is public in [BsdxModKit](https://github.com/johalon/BsdxModKit). If you are unsure, check what it does there (it only patches the exe in memory, adds data when the game saves, and writes a log to the game folder; it never goes online or starts other programs). To check that your download is genuine, compare it with the SHA-256 in the [install guide](install.md#checksums-sha-256). You can also build it yourself from the source.
 
 ### Installation
 

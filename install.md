@@ -32,6 +32,22 @@
 
 新しい zip の 3 つのファイルで、ゲームのフォルダのファイルを置き換えます。前のバージョンの `Update3.pac` だけを置いていた人も同じです。
 
+### そのほかの注意
+
+* **リプレイ**: 技の調整が変わるため、MOD を更新すると、透、ゲンハを使った前のリプレイは正しく再生できなくなります。
+* **ほかの MOD**: `Update3.pac` や `dinput8.dll` を使うほかの MOD とは、いっしょに使えません（同じ名前のファイルを上書きしてしまうため）。
+* **セーブ**: `dinput8.dll` は、ゲームがセーブするときに、増やした機体の枠の分をセーブの末尾に書き足します。MOD を外したゲームでも、同じセーブをそのまま読めます。ただし MOD なしで一度セーブすると、書き足した分（増やした枠の機体の成績・装備）は消えます。v3.0.0 の透とゲンハは元からある枠を使っているので、この影響はありません。
+
+### `dinput8.dll` を自分でビルドする
+
+配布している `dinput8.dll` を使いたくない人は、[BsdxModKit](https://github.com/johalon/BsdxModKit) の `tools/bsdxpatch` にあるソースから自分でビルドできます。MinGW-w64（32 ビット）で次のようにします。
+
+```
+i686-w64-mingw32-gcc -O2 -Wall -shared -static-libgcc -o dinput8.dll src/bsdxpatch.c src/dinput8.def -Wl,--enable-stdcall-fixup -s
+```
+
+コンパイラの版などでファイルの中身が少し変わるので、SHA-256 は配布物と同じにならないことがあります。
+
 ### 困ったとき
 
 * **透のボイスが鳴らない**: `dinput8.dll` がゲームのフォルダにあるか確かめてください。あれば `BsdxPatch.log` をメモ帳で開き、`[voice]` で始まる行が「適用」になっているか見てください。「見つからない」になっていたら、ゲームの版が上の表と違います。その場合、`dinput8.dll` は何もしません（機体はそのまま使えます）。
@@ -75,6 +91,22 @@ Put all 3 in the game folder (where `BaldrSky.exe` is). Starting the game create
 ### Updating
 
 Replace the 3 files in your game folder with the ones from the new zip. This is the same if you only had `Update3.pac` from an earlier version.
+
+### Other notes
+
+* **Replays**: moves get retuned, so after you update the mod, older replays that use Tooru or Genha will not play back correctly.
+* **Other mods**: it cannot be used together with another mod that also uses `Update3.pac` or `dinput8.dll` (the files would overwrite each other).
+* **Saves**: when the game saves, `dinput8.dll` appends the data for the extra mech slots to the end of the save. The game without the mod still reads the same save. If you save once without the mod, though, the appended data (records and loadouts of mechs in the extra slots) is lost. Tooru and Genha in v3.0.0 use existing slots, so they are not affected.
+
+### Building `dinput8.dll` yourself
+
+If you'd rather not use the distributed `dinput8.dll`, build it from the source in `tools/bsdxpatch` of [BsdxModKit](https://github.com/johalon/BsdxModKit) with MinGW-w64 (32-bit):
+
+```
+i686-w64-mingw32-gcc -O2 -Wall -shared -static-libgcc -o dinput8.dll src/bsdxpatch.c src/dinput8.def -Wl,--enable-stdcall-fixup -s
+```
+
+The output varies a little with the compiler version, so its SHA-256 may not match the distributed file.
 
 ### Troubleshooting
 
