@@ -1,6 +1,6 @@
 # 導入ガイド / Install guide
 
-[README](README.md) の手順で動かないときや、ディスク版・マスターピース版を使っているときに読んでください。
+[README](README.md) の手順で動かないときや、パッケージ版・マスターピース版を使っているときに読んでください。
 **English follows the Japanese section.**
 
 ---
@@ -12,17 +12,17 @@
 | 版 | 必要なこと |
 |---|---|
 | DMM 版 | そのまま使えます |
-| ディスク版 | 公式の最終アップデートを当てておいてください（公式のプロテクトなし版 1.08 でもかまいません）。4GB パッチ（下）も当てるのがおすすめです |
+| パッケージ版 | 公式の最終アップデートを当てておいてください（公式のプロテクトなし版 1.08 でもかまいません）。4GB パッチ（下）も当てるのがおすすめです |
 | マスターピース版 | update109 とディスクレスパッチを当てておいてください。4GB パッチ（下）も当てるのがおすすめです |
 
 * **公式のアップデートパッチ**: メーカーの公式サイトがもう無いため、手に入りにくくなっています。自分で探すか、MOD の制作者に SNS で直接問い合わせてください。
-* **4GB パッチ**: ディスク版とマスターピース版は、かるたさんの [LAA 化パッチ](https://note.com/karuta12jp/n/n5e0df8c529dc) を当てると、「メモリ確保に失敗しました」で落ちにくくなります。配布と使い方はリンク先を見てください。DMM 版には要りません。
+* **4GB パッチ**: パッケージ版とマスターピース版は、かるたさんの [LAA 化パッチ](https://note.com/karuta12jp/n/n5e0df8c529dc) を当てると、「メモリ確保に失敗しました」で落ちにくくなります。配布と使い方はリンク先を見てください。DMM 版には要りません。
 
 ### zip に入っているファイル
 
 | ファイル | 役割 |
 |---|---|
-| `Update3.pac` | 透とゲンハのデータ本体 |
+| `Update3.pac` | 追加データ本体 |
 | `dinput8.dll` | ゲームの起動時に、メモリの上だけで exe の動きを少し変える部品（BsdxPatch）。ボイスが出る機体数の上限を取り去る、機体数の上限を上げる、などをします。exe のファイルは書き換えません |
 | `BsdxPatch.ini` | `dinput8.dll` の設定。普段は触らなくてかまいません |
 
@@ -72,17 +72,17 @@ i686-w64-mingw32-gcc -O2 -Wall -shared -static-libgcc -o dinput8.dll src/bsdxpat
 | Edition | What you need |
 |---|---|
 | DMM | Works as is |
-| Disc | Apply the official final update (the official no-protect 1.08 also works). The 4GB patch below is recommended |
+| Package | Apply the official final update (the official no-protect 1.08 also works). The 4GB patch below is recommended |
 | Masterpiece | Apply update109 and the discless patch. The 4GB patch below is recommended |
 
 * **Official update patches**: the maker's website is gone, so they are hard to find. Look for them yourself, or contact the mod author directly on social media.
-* **4GB patch**: for the disc and Masterpiece editions, karuta's [LAA patch](https://note.com/karuta12jp/n/n5e0df8c529dc) (Japanese) makes "memory allocation failed" crashes less likely. Get it and its instructions from that page. The DMM edition does not need it.
+* **4GB patch**: for the package and Masterpiece editions, karuta's [LAA patch](https://note.com/karuta12jp/n/n5e0df8c529dc) (Japanese) makes "memory allocation failed" crashes less likely. Get it and its instructions from that page. The DMM edition does not need it.
 
 ### Files in the zip
 
 | File | What it does |
 |---|---|
-| `Update3.pac` | The Tooru and Genha data |
+| `Update3.pac` | The mod's added data |
 | `dinput8.dll` | BsdxPatch. When the game starts, it changes how the exe behaves in memory only: it removes the limit on how many mechs can have voices, raises the mech limit, and so on. The exe file is never modified |
 | `BsdxPatch.ini` | Settings for `dinput8.dll`. You normally don't need to touch it |
 
