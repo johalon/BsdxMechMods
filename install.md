@@ -50,7 +50,7 @@ i686-w64-mingw32-gcc -O2 -Wall -shared -static-libgcc -o dinput8.dll src/bsdxpat
 
 ### 困ったとき
 
-* **`dinput8.dll` が効いているか確かめたい**: ゲームを一度起動して終了したあと、ゲームのフォルダの `BsdxPatch.log` をメモ帳で開き、`[voice]` と `[slots]` で始まる行が「適用」になっているか見てください。ログが無ければ、`dinput8.dll` がゲームのフォルダにあるか確かめてください。「見つからない」になっていたら、ゲームの版が上の表と違います。その場合、`dinput8.dll` は何もしません（機体はそのまま使えます）。
+* **`dinput8.dll` が効いているか確かめたい**: ゲームを一度起動して終了したあと、ゲームのフォルダの `BsdxPatch.log` をメモ帳で開き、`[voice]` と `[slots]` で始まる行が「適用」になっているか見てください。ログが無ければ、`dinput8.dll` がゲームのフォルダにあるか確かめてください。「見つからない」になっていたら、ゲームの版が上の表と違います。その場合、`dinput8.dll` は何もせず、ゲームは起動してすぐに終了します（モリビトの分の機体の枠が足りないため）。表にある版で遊んでください。
 * **`dinput8.dll` が消えた、起動を止められた**: ウイルス対策ソフトのしわざです。下のチェックサムと同じファイルなら、ウイルス対策ソフトの除外に入れてください。気になる人はソースを [BsdxModKit](https://github.com/johalon/BsdxModKit) で確かめられます。
 * **セーブのフォルダが見つからない**: 「ドキュメント」が OneDrive の中にある PC では、`OneDrive\ドキュメント\GIGA\BALDRSKY_DIVEX\Save` にあります。
 * **MOD を前のバージョンに戻したら、地獄モードなどで落ちるようになった**: MOD の 3 つのファイルをいったん全部外して、ゲームを起動し、そのまま終了します。そのあと戻したいバージョンの MOD を入れ直してください。
@@ -60,7 +60,7 @@ i686-w64-mingw32-gcc -O2 -Wall -shared -static-libgcc -o dinput8.dll src/bsdxpat
 
 | ファイル | SHA-256 |
 |---|---|
-| `Update3.pac` | `AEACAC2525527E9CFDB3C3DDF2C13D003715BED58276873BE35E1F308608435C` |
+| `Update3.pac` | `E2519E1F7DED2ABC434C65C78FF23AC6FCE088E634E4546C3088AEDB563F66CE` |
 | `dinput8.dll` | `6D26A5704CAAF723D2809FFB8EC7DF3EF7AFB0AC9B78B852C1C9968943ECE9FA` |
 
 ---
@@ -110,7 +110,7 @@ The output varies a little with the compiler version, so its SHA-256 may not mat
 
 ### Troubleshooting
 
-* **Is `dinput8.dll` working?**: start and quit the game once, then open `BsdxPatch.log` in the game folder and look at the lines starting with `[voice]` and `[slots]` (the log is in Japanese: 適用 = applied, 見つからない = not found). If there is no log, check that `dinput8.dll` is in the game folder. If they were not applied, your edition is not one listed above, and `dinput8.dll` does nothing (the mechs still work).
+* **Is `dinput8.dll` working?**: start and quit the game once, then open `BsdxPatch.log` in the game folder and look at the lines starting with `[voice]` and `[slots]` (the log is in Japanese: 適用 = applied, 見つからない = not found). If there is no log, check that `dinput8.dll` is in the game folder. If they were not applied, your edition is not one listed above, and `dinput8.dll` does nothing, so the game closes right after it starts (there are not enough mech slots for Moribito). Use an edition listed above.
 * **`dinput8.dll` disappeared or was blocked**: your antivirus did that. If the file matches the checksum below, add it to your antivirus exclusions. You can check the source in [BsdxModKit](https://github.com/johalon/BsdxModKit).
 * **Can't find the save folder**: if your Documents folder is inside OneDrive, it is at `OneDrive\Documents\GIGA\BALDRSKY_DIVEX\Save`.
 * **After going back to an older mod version, the game crashes in Hell mode etc.**: remove all 3 mod files, start the game and quit, then install the version you want again.
