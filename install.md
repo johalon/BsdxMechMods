@@ -54,7 +54,7 @@ i686-w64-mingw32-gcc -O2 -Wall -shared -static-libgcc -o dinput8.dll src/bsdxpat
 * **`dinput8.dll` が消えた、起動を止められた**: ウイルス対策ソフトのしわざです。下のチェックサムと同じファイルなら、ウイルス対策ソフトの除外に入れてください。気になる人はソースを [BsdxModKit](https://github.com/johalon/BsdxModKit) で確かめられます。
 * **セーブのフォルダが見つからない**: 「ドキュメント」が OneDrive の中にある PC では、`OneDrive\ドキュメント\GIGA\BALDRSKY_DIVEX\Save` にあります。
 * **MOD を前のバージョンに戻したら、地獄モードなどで落ちるようになった**: MOD の 3 つのファイルをいったん全部外して、ゲームを起動し、そのまま終了します。そのあと戻したいバージョンの MOD を入れ直してください。
-* **落ちた、おかしな動きをした**: `BsdxPatch.log` を添えて [Issues](../../issues) で教えてください。
+* **落ちた、おかしな動きをした**: `BsdxPatch.log` を添えて、MOD の制作者に SNS で直接教えてください。
 
 ### チェックサム（SHA-256）
 
@@ -114,7 +114,7 @@ The output varies a little with the compiler version, so its SHA-256 may not mat
 * **`dinput8.dll` disappeared or was blocked**: your antivirus did that. If the file matches the checksum below, add it to your antivirus exclusions. You can check the source in [BsdxModKit](https://github.com/johalon/BsdxModKit).
 * **Can't find the save folder**: if your Documents folder is inside OneDrive, it is at `OneDrive\Documents\GIGA\BALDRSKY_DIVEX\Save`.
 * **After going back to an older mod version, the game crashes in Hell mode etc.**: remove all 3 mod files, start the game and quit, then install the version you want again.
-* **Crashes or odd behavior**: tell us in [Issues](../../issues), with your `BsdxPatch.log`.
+* **Crashes or odd behavior**: contact the mod author directly on social media, with your `BsdxPatch.log`.
 
 ### Checksums (SHA-256)
 
