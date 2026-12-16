@@ -12,7 +12,7 @@
 | 版 | 必要なこと |
 |---|---|
 | DMM 版 | そのまま使えます |
-| パッケージ版 | 公式の最終アップデートを当てておいてください（公式のプロテクトなし版 1.08 でもかまいません）。4GB パッチ（下）も当てるのがおすすめです |
+| パッケージ版 | 1.07 にアップデートしておいてください（ディスクレス版 1.08 でもかまいません）。4GB パッチ（下）も当てるのがおすすめです |
 | マスターピース版 | update109 とディスクレスパッチを当てておいてください。4GB パッチ（下）も当てるのがおすすめです |
 
 * **公式のアップデートパッチ**: メーカーの公式サイトがもう無いため、手に入りにくくなっています。自分で探すか、MOD の制作者に SNS で直接問い合わせてください。
@@ -72,7 +72,7 @@ i686-w64-mingw32-gcc -O2 -Wall -shared -static-libgcc -o dinput8.dll src/bsdxpat
 | Edition | What you need |
 |---|---|
 | DMM | Works as is |
-| Package | Apply the official final update (the official no-protect 1.08 also works). The 4GB patch below is recommended |
+| Package | Update it to 1.07 (the discless 1.08 also works). The 4GB patch below is recommended |
 | Masterpiece | Apply update109 and the discless patch. The 4GB patch below is recommended |
 
 * **Official update patches**: the maker's website is gone, so they are hard to find. Look for them yourself, or contact the mod author directly on social media.
