@@ -22,14 +22,15 @@ An unofficial mod that makes Tooru and Genha from BFE playable in BSX. **English
 
 ### 導入方法
 
-1. **セーブのバックアップ**: 「ドキュメント」フォルダの中の `GIGA\BALDRSKY_DIVEX\Save` フォルダを、フォルダごと別の場所にコピーします。
-2. [Releases](../../releases/latest) から `BsdxMechMods_v3.0.0.zip` をダウンロードします。
-3. zip の中の 3 つのファイル（`Update3.pac`、`dinput8.dll`、`BsdxPatch.ini`）を、ゲームのフォルダ（`BaldrSky.exe` があるフォルダ）にコピーします。「置き換えますか」と聞かれたら、置き換えます。
-4. ゲームを起動し、機体選択画面で村正の次にいる透、ゲンハを選びます。
+1. [Releases](../../releases/latest) から最新の zip（`BsdxMechMods_v….zip`）をダウンロードします。
+2. zip の中の 3 つのファイル（`Update3.pac`、`dinput8.dll`、`BsdxPatch.ini`）を、ゲームのフォルダ（`BaldrSky.exe` があるフォルダ）にコピーします。「置き換えますか」と聞かれたら、置き換えます。
+3. ゲームを起動し、機体選択画面で追加機体を確認します。
 
-**やめるとき**は、ゲームのフォルダからその 3 つのファイルと `BsdxPatch.log` を消すだけです。ゲーム本体のファイルは書き換えません。
+パッケージ版・マスターピース版の人、うまく動かない人は [導入ガイド](install.md) を見てください。
 
-ディスク版・マスターピース版の人、うまく動かない人は [導入ガイド](install.md) を見てください。
+### やめるとき
+
+ゲームのフォルダから、上の 3 つのファイルと `BsdxPatch.log` を消すだけです。ゲーム本体のファイルは書き換えません。
 
 ### くわしい説明
 
@@ -60,14 +61,15 @@ An unofficial mod that makes Tooru and Genha from BFE playable in BSX. **English
 
 ### Installation
 
-1. **Back up your saves**: copy the folder `GIGA\BALDRSKY_DIVEX\Save` inside your Documents folder to somewhere else.
-2. Download `BsdxMechMods_v3.0.0.zip` from [Releases](../../releases/latest).
-3. Copy the 3 files in the zip (`Update3.pac`, `dinput8.dll`, `BsdxPatch.ini`) into your game folder (where `BaldrSky.exe` is). If asked, replace the existing files.
-4. Start the game and pick Tooru or Genha, right after Muramasa on the mech select screen.
+1. Download the latest zip (`BsdxMechMods_v….zip`) from [Releases](../../releases/latest).
+2. Copy the 3 files in the zip (`Update3.pac`, `dinput8.dll`, `BsdxPatch.ini`) into your game folder (where `BaldrSky.exe` is). If asked, replace the existing files.
+3. Start the game and check the added mechs on the mech select screen.
 
-**To uninstall**, delete those 3 files and `BsdxPatch.log` from the game folder. No game files are modified.
+If you have the package or Masterpiece edition, or something does not work, see the [install guide](install.md).
 
-If you have the disc or Masterpiece edition, or something does not work, see the [install guide](install.md).
+### Uninstall
+
+Delete the 3 files above and `BsdxPatch.log` from the game folder. No game files are modified.
 
 ### More details
 
