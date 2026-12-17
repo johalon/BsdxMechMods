@@ -13,7 +13,8 @@ BFE の機体「透」と「ゲンハ」、ジンキの「モリビト」を、B
 
 * 機体選択画面では、村正の次にモリビト、透、ゲンハの順で並んでいます。
 * 透とゲンハの見た目、エフェクト、効果音、ボイスは BFE のものです。透、ゲンハは、原作の動きをできるだけ再現したうえで、BSX で遊びやすいように調整しています。
-* モリビトは、[NeXAS_DX](https://github.com/Karaik/NeXAS_DX) の移植を収録しています。技の数値は [DX_MOD_PAC](https://github.com/Karaik/DX_MOD_PAC) の JINKI強化版.pac 相当です。モリビトの分の機体の枠を作るため、この MOD は `dinput8.dll` が無いと起動しません。
+* モリビトは、[NeXAS_DX](https://github.com/Karaik/NeXAS_DX) の移植を収録しています。技の数値は [DX_MOD_PAC](https://github.com/Karaik/DX_MOD_PAC) の JINKI強化版.pac 相当です。
+* 追加機体は新しい機体の枠を使うため、この MOD は `dinput8.dll` が無いと起動しません。
 
 | 機体 | 移植した武装 |
 |---|---|
@@ -58,7 +59,8 @@ This mod adds **Tooru** and **Genha** from BFE and **Moribito** from JINKI as pl
 
 * On the mech select screen, Moribito, Tooru and Genha come right after Muramasa, in that order.
 * Tooru's and Genha's visuals, effects, sound effects and voices come from BFE. Their BFE movement is reproduced as closely as possible, then tuned to play well in BSX.
-* Moribito: This is the port from [NeXAS_DX](https://github.com/Karaik/NeXAS_DX). Move values are equivalent to JINKI強化版.pac (enhanced) in [DX_MOD_PAC](https://github.com/Karaik/DX_MOD_PAC). Because Moribito needs extra mech slots, the mod does not start without `dinput8.dll`.
+* Moribito: This is the port from [NeXAS_DX](https://github.com/Karaik/NeXAS_DX). Move values are equivalent to JINKI強化版.pac (enhanced) in [DX_MOD_PAC](https://github.com/Karaik/DX_MOD_PAC).
+* The added mechs use new mech slots, so the mod does not start without `dinput8.dll`.
 
 | Mech | Ported weapons |
 |---|---|

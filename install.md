@@ -50,7 +50,7 @@ i686-w64-mingw32-gcc -O2 -Wall -shared -static-libgcc -o dinput8.dll src/bsdxpat
 
 ### 困ったとき
 
-* **`dinput8.dll` が効いているか確かめたい**: ゲームを一度起動して終了したあと、ゲームのフォルダの `BsdxPatch.log` をメモ帳で開き、`[voice]` と `[slots]` で始まる行が「適用」になっているか見てください。ログが無ければ、`dinput8.dll` がゲームのフォルダにあるか確かめてください。「見つからない」になっていたら、ゲームの版が上の表と違います。その場合、`dinput8.dll` は何もせず、ゲームは起動してすぐに終了します（モリビトの分の機体の枠が足りないため）。表にある版で遊んでください。
+* **`dinput8.dll` が効いているか確かめたい**: ゲームを一度起動して終了したあと、ゲームのフォルダの `BsdxPatch.log` をメモ帳で開き、`[voice]` と `[slots]` で始まる行が「適用」になっているか見てください。ログが無ければ、`dinput8.dll` がゲームのフォルダにあるか確かめてください。「見つからない」になっていたら、ゲームの版が上の表と違います。その場合、`dinput8.dll` は何もせず、ゲームは起動してすぐに終了します（追加機体の分の機体の枠が足りないため）。表にある版で遊んでください。
 * **`dinput8.dll` が消えた、起動を止められた**: ウイルス対策ソフトのしわざです。下のチェックサムと同じファイルなら、ウイルス対策ソフトの除外に入れてください。気になる人はソースを [BsdxModKit](https://github.com/johalon/BsdxModKit) で確かめられます。
 * **MOD を前のバージョンに戻したら、地獄モードなどで落ちるようになった**: MOD の 3 つのファイルをいったん全部外して、ゲームを起動し、ある程度遊んでから終了します（セーブが書き込まれるところまで進めるため）。そのあと戻したいバージョンの MOD を入れ直してください。
 * **落ちた、おかしな動きをした**: `BsdxPatch.log` を添えて、MOD の制作者に SNS で直接教えてください。
@@ -59,7 +59,7 @@ i686-w64-mingw32-gcc -O2 -Wall -shared -static-libgcc -o dinput8.dll src/bsdxpat
 
 | ファイル | SHA-256 |
 |---|---|
-| `Update3.pac` | `CA433EB493CBD03296F1DD1233A0A605227DE29EF34618E6BEB53C26603F115D` |
+| `Update3.pac` | `87E3804CB2F2E234543D0DEE7C61ABB3091104969268AAE75521AB6A20A92372` |
 | `dinput8.dll` | `6D26A5704CAAF723D2809FFB8EC7DF3EF7AFB0AC9B78B852C1C9968943ECE9FA` |
 
 ---
@@ -109,7 +109,7 @@ The output varies a little with the compiler version, so its SHA-256 may not mat
 
 ### Troubleshooting
 
-* **Is `dinput8.dll` working?**: start and quit the game once, then open `BsdxPatch.log` in the game folder and look at the lines starting with `[voice]` and `[slots]` (the log is in Japanese: 適用 = applied, 見つからない = not found). If there is no log, check that `dinput8.dll` is in the game folder. If they were not applied, your edition is not one listed above, and `dinput8.dll` does nothing, so the game closes right after it starts (there are not enough mech slots for Moribito). Use an edition listed above.
+* **Is `dinput8.dll` working?**: start and quit the game once, then open `BsdxPatch.log` in the game folder and look at the lines starting with `[voice]` and `[slots]` (the log is in Japanese: 適用 = applied, 見つからない = not found). If there is no log, check that `dinput8.dll` is in the game folder. If they were not applied, your edition is not one listed above, and `dinput8.dll` does nothing, so the game closes right after it starts (there are not enough mech slots for the added mechs). Use an edition listed above.
 * **`dinput8.dll` disappeared or was blocked**: your antivirus did that. If the file matches the checksum below, add it to your antivirus exclusions. You can check the source in [BsdxModKit](https://github.com/johalon/BsdxModKit).
 * **After going back to an older mod version, the game crashes in Hell mode etc.**: remove all 3 mod files, start the game, play for a while and quit (so the game actually writes the save), then install the version you want again.
 * **Crashes or odd behavior**: contact the mod author directly on social media, with your `BsdxPatch.log`.
