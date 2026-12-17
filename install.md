@@ -13,7 +13,7 @@
 |---|---|
 | DMM 版 | そのまま使えます |
 | パッケージ版 | 1.07 にアップデートしておいてください（ディスクレス版 1.08 でもかまいません）。4GB パッチ（下）も当てるのがおすすめです |
-| マスターピース版 | update109 とディスクレスパッチを当てておいてください。4GB パッチ（下）も当てるのがおすすめです |
+| マスターピース版 | 1.09 にアップデートし、ディスクレスパッチを当てておいてください。4GB パッチ（下）も当てるのがおすすめです |
 
 * **公式のアップデートパッチ**: メーカーの公式サイトがもう無いため、手に入りにくくなっています。自分で探すか、MOD の制作者に SNS で直接問い合わせてください。
 * **4GB パッチ**: パッケージ版とマスターピース版は、かるたさんの [LAA 化パッチ](https://note.com/karuta12jp/n/n5e0df8c529dc) を当てると、「メモリ確保に失敗しました」で落ちにくくなります。配布と使い方はリンク先を見てください。DMM 版には要りません。
@@ -52,8 +52,7 @@ i686-w64-mingw32-gcc -O2 -Wall -shared -static-libgcc -o dinput8.dll src/bsdxpat
 
 * **`dinput8.dll` が効いているか確かめたい**: ゲームを一度起動して終了したあと、ゲームのフォルダの `BsdxPatch.log` をメモ帳で開き、`[voice]` と `[slots]` で始まる行が「適用」になっているか見てください。ログが無ければ、`dinput8.dll` がゲームのフォルダにあるか確かめてください。「見つからない」になっていたら、ゲームの版が上の表と違います。その場合、`dinput8.dll` は何もせず、ゲームは起動してすぐに終了します（モリビトの分の機体の枠が足りないため）。表にある版で遊んでください。
 * **`dinput8.dll` が消えた、起動を止められた**: ウイルス対策ソフトのしわざです。下のチェックサムと同じファイルなら、ウイルス対策ソフトの除外に入れてください。気になる人はソースを [BsdxModKit](https://github.com/johalon/BsdxModKit) で確かめられます。
-* **セーブのフォルダが見つからない**: 「ドキュメント」が OneDrive の中にある PC では、`OneDrive\ドキュメント\GIGA\BALDRSKY_DIVEX\Save` にあります。
-* **MOD を前のバージョンに戻したら、地獄モードなどで落ちるようになった**: MOD の 3 つのファイルをいったん全部外して、ゲームを起動し、そのまま終了します。そのあと戻したいバージョンの MOD を入れ直してください。
+* **MOD を前のバージョンに戻したら、地獄モードなどで落ちるようになった**: MOD の 3 つのファイルをいったん全部外して、ゲームを起動し、ある程度遊んでから終了します（セーブが書き込まれるところまで進めるため）。そのあと戻したいバージョンの MOD を入れ直してください。
 * **落ちた、おかしな動きをした**: `BsdxPatch.log` を添えて、MOD の制作者に SNS で直接教えてください。
 
 ### チェックサム（SHA-256）
@@ -73,7 +72,7 @@ i686-w64-mingw32-gcc -O2 -Wall -shared -static-libgcc -o dinput8.dll src/bsdxpat
 |---|---|
 | DMM | Works as is |
 | Package | Update it to 1.07 (the discless 1.08 also works). The 4GB patch below is recommended |
-| Masterpiece | Apply update109 and the discless patch. The 4GB patch below is recommended |
+| Masterpiece | Update it to 1.09 and apply the discless patch. The 4GB patch below is recommended |
 
 * **Official update patches**: the maker's website is gone, so they are hard to find. Look for them yourself, or contact the mod author directly on social media.
 * **4GB patch**: for the package and Masterpiece editions, karuta's [LAA patch](https://note.com/karuta12jp/n/n5e0df8c529dc) (Japanese) makes "memory allocation failed" crashes less likely. Get it and its instructions from that page. The DMM edition does not need it.
@@ -112,8 +111,7 @@ The output varies a little with the compiler version, so its SHA-256 may not mat
 
 * **Is `dinput8.dll` working?**: start and quit the game once, then open `BsdxPatch.log` in the game folder and look at the lines starting with `[voice]` and `[slots]` (the log is in Japanese: 適用 = applied, 見つからない = not found). If there is no log, check that `dinput8.dll` is in the game folder. If they were not applied, your edition is not one listed above, and `dinput8.dll` does nothing, so the game closes right after it starts (there are not enough mech slots for Moribito). Use an edition listed above.
 * **`dinput8.dll` disappeared or was blocked**: your antivirus did that. If the file matches the checksum below, add it to your antivirus exclusions. You can check the source in [BsdxModKit](https://github.com/johalon/BsdxModKit).
-* **Can't find the save folder**: if your Documents folder is inside OneDrive, it is at `OneDrive\Documents\GIGA\BALDRSKY_DIVEX\Save`.
-* **After going back to an older mod version, the game crashes in Hell mode etc.**: remove all 3 mod files, start the game and quit, then install the version you want again.
+* **After going back to an older mod version, the game crashes in Hell mode etc.**: remove all 3 mod files, start the game, play for a while and quit (so the game actually writes the save), then install the version you want again.
 * **Crashes or odd behavior**: contact the mod author directly on social media, with your `BsdxPatch.log`.
 
 ### Checksums (SHA-256)
