@@ -30,13 +30,15 @@
 
 ### 更新するとき
 
-新しい zip の 3 つのファイルで、ゲームのフォルダのファイルを置き換えます。前のバージョンの `Update3.pac` だけを置いていた人も同じです。
+新しい zip の 3 つのファイルを**必ず 3 つとも**、ゲームのフォルダに上書きします。一部だけ新しくすると、追加機体の新しい成績や装備が保存されないことがあります。前のバージョンの `Update3.pac` だけを置いていた人も、3 つとも置いてください。
+
+v2.0.0 で遊んだ透とゲンハの成績・装備は、v3.0.0 には引き継がれません（黒い空、カゲロウ・凛のものとして残ります）。この 2 機の装備は、装備画面で付け直してください。
 
 ### そのほかの注意
 
 * **リプレイ**: 技の調整が変わるため、MOD を更新すると、透、ゲンハを使った前のリプレイは正しく再生できなくなります。
 * **ほかの MOD**: `Update3.pac` や `dinput8.dll` を使うほかの MOD とは、いっしょに使えません（同じ名前のファイルを上書きしてしまうため）。
-* **セーブ**: `dinput8.dll` は、ゲームがセーブするときに、増やした機体の枠の分をセーブの末尾に書き足します。MOD を外して遊ぶときは、入れる前にバックアップしておいたセーブに戻してください。
+* **セーブ**: `dinput8.dll` は、ゲームがセーブするときに、増やした機体の枠の分をセーブの末尾に書き足します。MOD を外して遊ぶときは、先に `Save` フォルダを丸ごとバックアップしてください。**MOD なしで起動して終了すると、追加機体の成績・装備はセーブから消えます。** その次に起動すると、ゲームが自動で作る控え（`ConfigOK.dat`）からも消えます。元からある機体の分は消えません。
 
 ### `dinput8.dll` を自分でビルドする
 
@@ -50,17 +52,17 @@ i686-w64-mingw32-gcc -O2 -Wall -shared -static-libgcc -o dinput8.dll src/bsdxpat
 
 ### 困ったとき
 
-* **`dinput8.dll` が効いているか確かめたい**: ゲームを一度起動して終了したあと、ゲームのフォルダの `BsdxPatch.log` をメモ帳で開き、`[voice]` と `[slots]` で始まる行が「適用」になっているか見てください。ログが無ければ、`dinput8.dll` がゲームのフォルダにあるか確かめてください。「見つからない」になっていたら、ゲームの版が上の表と違います。その場合、`dinput8.dll` は何もせず、ゲームは起動してすぐに終了します（追加機体の分の機体の枠が足りないため）。表にある版で遊んでください。
+* **`dinput8.dll` が効いているか確かめたい**: ゲームを一度起動して終了したあと、ゲームのフォルダの `BsdxPatch.log` をメモ帳で開き、`[voice]` と `[slots]` で始まる行が「適用」になっているか見てください。ログが無ければ、`dinput8.dll` がゲームのフォルダにあるか確かめてください。「見つからない」になっていたら、ゲームの版が上の表と違います。その場合、追加機体は使えません。表にある版で遊んでください。
+* **追加機体を選ぶと、何も出ずにゲームが閉じる**: `dinput8.dll` がゲームのフォルダに無いか、効いていません。タイトルや元からある機体は普通に動くので、気づきにくいです。上の項目のとおりに確かめてください。`BsdxPatch.log` は、ゲームを起動した日時のものか（1 行目）も見てください。
 * **`dinput8.dll` が消えた、起動を止められた**: ウイルス対策ソフトのしわざです。下のチェックサムと同じファイルなら、ウイルス対策ソフトの除外に入れてください。気になる人はソースを [BsdxModKit](https://github.com/johalon/BsdxModKit) で確かめられます。
-* **MOD を前のバージョンに戻したら、地獄モードなどで落ちるようになった**: MOD の 3 つのファイルをいったん全部外して、ゲームを起動し、ある程度遊んでから終了します（セーブが書き込まれるところまで進めるため）。そのあと戻したいバージョンの MOD を入れ直してください。
-* **落ちた、おかしな動きをした**: `BsdxPatch.log` を添えて、MOD の制作者に SNS で直接教えてください。
+* **落ちた、おかしな動きをした**: `BsdxPatch.log` と `BsdxPatch.prev.log`（1 つ前の起動の記録）を添えて、MOD の制作者に SNS で直接教えてください。
 
 ### チェックサム（SHA-256）
 
 | ファイル | SHA-256 |
 |---|---|
 | `Update3.pac` | `C0C78B93033B0E26290D13BF494D88519272B811987900B90DE3F0163F6AFBAF` |
-| `dinput8.dll` | `C2D9DE4B8B32DCFB6ED36E12E9711061F77A0EAD927E1C26B3ED64F9368A656F` |
+| `dinput8.dll` | `BA3AD7F3636B77B410BF7F16516FE0BD1F0CA29671ACA4FA1C083FF41EFCB993` |
 
 ---
 
@@ -89,13 +91,15 @@ Put all 3 in the game folder (where `BaldrSky.exe` is). Starting the game create
 
 ### Updating
 
-Replace the 3 files in your game folder with the ones from the new zip. This is the same if you only had `Update3.pac` from an earlier version.
+Overwrite **all 3 files** in your game folder with the ones from the new zip. If you update only some of them, new records and loadouts of the added mechs may not be saved. If you only had `Update3.pac` from an earlier version, still copy all 3.
+
+Tooru's and Genha's records and loadouts from v2.0.0 do not carry over to v3.0.0 (they stay as Kuroi Sora's and Kagerou Rin's). Set those two mechs' loadouts again on the equipment screen.
 
 ### Other notes
 
 * **Replays**: moves get retuned, so after you update the mod, older replays that use Tooru or Genha will not play back correctly.
 * **Other mods**: it cannot be used together with another mod that also uses `Update3.pac` or `dinput8.dll` (the files would overwrite each other).
-* **Saves**: when the game saves, `dinput8.dll` appends the data for the extra mech slots to the end of the save. To play without the mod, go back to the save you backed up before installing.
+* **Saves**: when the game saves, `dinput8.dll` appends the data for the extra mech slots to the end of the save. Before you play without the mod, back up the whole `Save` folder. **If you start and quit the game without the mod, the added mechs' records and loadouts are removed from the save.** The next start removes them from the copy the game keeps (`ConfigOK.dat`) as well. The original mechs' data stays.
 
 ### Building `dinput8.dll` yourself
 
@@ -109,10 +113,10 @@ The output varies a little with the compiler version, so its SHA-256 may not mat
 
 ### Troubleshooting
 
-* **Is `dinput8.dll` working?**: start and quit the game once, then open `BsdxPatch.log` in the game folder and look at the lines starting with `[voice]` and `[slots]` (the log is in Japanese: 適用 = applied, 見つからない = not found). If there is no log, check that `dinput8.dll` is in the game folder. If they were not applied, your edition is not one listed above, and `dinput8.dll` does nothing, so the game closes right after it starts (there are not enough mech slots for the added mechs). Use an edition listed above.
+* **Is `dinput8.dll` working?**: start and quit the game once, then open `BsdxPatch.log` in the game folder and look at the lines starting with `[voice]` and `[slots]` (the log is in Japanese: 適用 = applied, 見つからない = not found). If there is no log, check that `dinput8.dll` is in the game folder. If they were not applied, your edition is not one listed above, and the added mechs cannot be used. Use an edition listed above.
+* **The game closes without a message when you pick an added mech**: `dinput8.dll` is missing from the game folder or not working. The title screen and the original mechs still work, so this is easy to miss. Check it as described above, and make sure the date on the first line of `BsdxPatch.log` is the time you started the game.
 * **`dinput8.dll` disappeared or was blocked**: your antivirus did that. If the file matches the checksum below, add it to your antivirus exclusions. You can check the source in [BsdxModKit](https://github.com/johalon/BsdxModKit).
-* **After going back to an older mod version, the game crashes in Hell mode etc.**: remove all 3 mod files, start the game, play for a while and quit (so the game actually writes the save), then install the version you want again.
-* **Crashes or odd behavior**: contact the mod author directly on social media, with your `BsdxPatch.log`.
+* **Crashes or odd behavior**: contact the mod author directly on social media, with your `BsdxPatch.log` and `BsdxPatch.prev.log` (the log of the previous start).
 
 ### Checksums (SHA-256)
 

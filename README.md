@@ -30,7 +30,7 @@ An unofficial mod that makes Tooru and Genha from BFE playable in BSX. **English
 
 ### やめるとき
 
-ゲームのフォルダから、上の 3 つのファイルと `BsdxPatch.log` を消すだけです。ゲーム本体のファイルは書き換えません。
+ゲームのフォルダから、上の 3 つのファイルと `BsdxPatch.log`・`BsdxPatch.prev.log` を消すだけです。ゲーム本体のファイルは書き換えません。
 
 ### くわしい説明
 
@@ -69,7 +69,7 @@ If you have the package or Masterpiece edition, or something does not work, see 
 
 ### Uninstall
 
-Delete the 3 files above and `BsdxPatch.log` from the game folder. No game files are modified.
+Delete the 3 files above, `BsdxPatch.log` and `BsdxPatch.prev.log` from the game folder. No game files are modified.
 
 ### More details
 
