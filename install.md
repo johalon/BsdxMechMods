@@ -32,20 +32,20 @@
 
 新しい zip の 3 つのファイルを**必ず 3 つとも**、ゲームのフォルダに上書きします。一部だけ新しくすると、追加機体の新しい成績や装備が保存されないことがあります。前のバージョンの `Update3.pac` だけを置いていた人も、3 つとも置いてください。
 
-v2.0.0 で遊んだ透とゲンハの成績・装備は、v3.0.0 には引き継がれません（黒い空、カゲロウ・凛のものとして残ります）。この 2 機の装備は、装備画面で付け直してください。
+v2.0.0 で遊んだ透とゲンハの成績・装備は、v3.0.0 には引き継がれません（黒い空、カゲロウ・凛のものとして残ります）。この 2 機の装備は、装備画面で付け直してください。黒い空とカゲロウ・凛には透とゲンハの装備が残っているので、この 2 機の装備も見直してください。
 
 ### そのほかの注意
 
-* **リプレイ**: 技の調整が変わるため、MOD を更新すると、透、ゲンハを使った前のリプレイは正しく再生できなくなります。
+* **リプレイ**: 技の調整が変わるため、MOD を更新すると、追加機体が出る前のリプレイは正しく再生できなくなります。
 * **ほかの MOD**: `Update3.pac` や `dinput8.dll` を使うほかの MOD とは、いっしょに使えません（同じ名前のファイルを上書きしてしまうため）。
 * **セーブ**: `dinput8.dll` は、ゲームがセーブするときに、増やした機体の枠の分をセーブの末尾に書き足します。MOD を外して遊ぶときは、先に `Save` フォルダを丸ごとバックアップしてください。**MOD なしで起動して終了すると、追加機体の成績・装備はセーブから消えます。** その次に起動すると、ゲームが自動で作る控え（`ConfigOK.dat`）からも消えます。元からある機体の分は消えません。
 
 ### `dinput8.dll` を自分でビルドする
 
-配布している `dinput8.dll` を使いたくない人は、[BsdxModKit](https://github.com/johalon/BsdxModKit) の `tools/bsdxpatch` にあるソースから自分でビルドできます。MinGW-w64（32 ビット）で次のようにします。
+配布している `dinput8.dll` を使いたくない人は、[BsdxModKit](https://github.com/johalon/BsdxModKit) の `tools/bsdxpatch` にあるソースから自分でビルドできます。Visual Studio（C++ のビルドツール）を入れて、次のようにします。
 
 ```
-i686-w64-mingw32-gcc -O2 -Wall -shared -static-libgcc -o dinput8.dll src/bsdxpatch.c src/dinput8.def -Wl,--enable-stdcall-fixup -s
+build_msvc.bat 出力フォルダ
 ```
 
 コンパイラの版などでファイルの中身が少し変わるので、SHA-256 は配布物と同じにならないことがあります。
@@ -61,7 +61,7 @@ i686-w64-mingw32-gcc -O2 -Wall -shared -static-libgcc -o dinput8.dll src/bsdxpat
 
 | ファイル | SHA-256 |
 |---|---|
-| `Update3.pac` | `C0C78B93033B0E26290D13BF494D88519272B811987900B90DE3F0163F6AFBAF` |
+| `Update3.pac` | `7C8A219599910ECD5E06EF64782EA64431ACC62A1F52F0F4059D394BA09F6E4B` |
 | `dinput8.dll` | `BA3AD7F3636B77B410BF7F16516FE0BD1F0CA29671ACA4FA1C083FF41EFCB993` |
 
 ---
@@ -93,20 +93,20 @@ Put all 3 in the game folder (where `BaldrSky.exe` is). Starting the game create
 
 Overwrite **all 3 files** in your game folder with the ones from the new zip. If you update only some of them, new records and loadouts of the added mechs may not be saved. If you only had `Update3.pac` from an earlier version, still copy all 3.
 
-Tooru's and Genha's records and loadouts from v2.0.0 do not carry over to v3.0.0 (they stay as Kuroi Sora's and Kagerou Rin's). Set those two mechs' loadouts again on the equipment screen.
+Tooru's and Genha's records and loadouts from v2.0.0 do not carry over to v3.0.0 (they stay as Kuroi Sora's and Kagerou Rin's). Set Tooru's and Genha's loadouts again on the equipment screen, and check Kuroi Sora's and Kagerou Rin's as well.
 
 ### Other notes
 
-* **Replays**: moves get retuned, so after you update the mod, older replays that use Tooru or Genha will not play back correctly.
+* **Replays**: moves get retuned, so after you update the mod, older replays with any of the added mechs will not play back correctly.
 * **Other mods**: it cannot be used together with another mod that also uses `Update3.pac` or `dinput8.dll` (the files would overwrite each other).
 * **Saves**: when the game saves, `dinput8.dll` appends the data for the extra mech slots to the end of the save. Before you play without the mod, back up the whole `Save` folder. **If you start and quit the game without the mod, the added mechs' records and loadouts are removed from the save.** The next start removes them from the copy the game keeps (`ConfigOK.dat`) as well. The original mechs' data stays.
 
 ### Building `dinput8.dll` yourself
 
-If you'd rather not use the distributed `dinput8.dll`, build it from the source in `tools/bsdxpatch` of [BsdxModKit](https://github.com/johalon/BsdxModKit) with MinGW-w64 (32-bit):
+If you'd rather not use the distributed `dinput8.dll`, build it from the source in `tools/bsdxpatch` of [BsdxModKit](https://github.com/johalon/BsdxModKit) with Visual Studio (C++ build tools):
 
 ```
-i686-w64-mingw32-gcc -O2 -Wall -shared -static-libgcc -o dinput8.dll src/bsdxpatch.c src/dinput8.def -Wl,--enable-stdcall-fixup -s
+build_msvc.bat OUTPUT_FOLDER
 ```
 
 The output varies a little with the compiler version, so its SHA-256 may not match the distributed file.

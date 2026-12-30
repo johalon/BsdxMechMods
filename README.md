@@ -1,7 +1,7 @@
 # BSX MOD
 
-BFE の機体「透」と「ゲンハ」を、BSX の自機として使えるようにする非公式 MOD です。
-An unofficial mod that makes Tooru and Genha from BFE playable in BSX. **English follows the Japanese section.**
+BFE の機体「透」「ゲンハ」「リヴァイアサン」「YUKI」とジンキの「モリビト」を BSX の自機として使えるようにし、この 5 機が敵として出る地獄ステージを追加する非公式 MOD です。
+An unofficial mod for BSX that adds Tooru, Genha, Leviathan and YUKI from BFE and Moribito from JINKI as playable mechs, plus Hell mode stages where you fight them. **English follows the Japanese section.**
 
 ---
 
@@ -24,7 +24,7 @@ An unofficial mod that makes Tooru and Genha from BFE playable in BSX. **English
 
 1. [Releases](../../releases/latest) から最新の zip（`BsdxMechMods_v….zip`）をダウンロードします。
 2. zip の中の 3 つのファイル（`Update3.pac`、`dinput8.dll`、`BsdxPatch.ini`）を、ゲームのフォルダ（`BaldrSky.exe` があるフォルダ）にコピーします。「置き換えますか」と聞かれたら、置き換えます。
-3. ゲームを起動し、機体選択画面で追加機体を確認します。
+3. ゲームを起動し、機体選択画面で追加機体を確認します。追加ステージは、地獄の 101〜111 です。
 
 パッケージ版・マスターピース版の人、うまく動かない人は [導入ガイド](install.md) を見てください。
 
@@ -37,6 +37,9 @@ An unofficial mod that makes Tooru and Genha from BFE playable in BSX. **English
 * [MOD の紹介と移植内容](about.md)
 * 透: [調整の内容](tuning_tooru.md)、[武装一覧](weapon_list_ja.md)
 * ゲンハ: [調整の内容](tuning_genha.md)、[武装一覧](weapon_list_genha_ja.md)
+* リヴァイアサン: [調整の内容](tuning_leviathan.md)、[武装一覧](weapon_list_leviathan_ja.md)
+* YUKI: [調整の内容](tuning_yuki.md)、[武装一覧](weapon_list_yuki_ja.md)
+* モリビト: [武装一覧](weapon_list_moribito_ja.md)
 
 ### 免責事項
 
@@ -63,7 +66,7 @@ An unofficial mod that makes Tooru and Genha from BFE playable in BSX. **English
 
 1. Download the latest zip (`BsdxMechMods_v….zip`) from [Releases](../../releases/latest).
 2. Copy the 3 files in the zip (`Update3.pac`, `dinput8.dll`, `BsdxPatch.ini`) into your game folder (where `BaldrSky.exe` is). If asked, replace the existing files.
-3. Start the game and check the added mechs on the mech select screen.
+3. Start the game and check the added mechs on the mech select screen. The added stages are Hell 101 to 111.
 
 If you have the package or Masterpiece edition, or something does not work, see the [install guide](install.md).
 
@@ -76,6 +79,9 @@ Delete the 3 files above, `BsdxPatch.log` and `BsdxPatch.prev.log` from the game
 * [About the mod and what was ported](about.md)
 * Tooru: [tuning](tuning_tooru.md), [weapon list](weapon_list_ja.md) (Japanese)
 * Genha: [tuning](tuning_genha.md), [weapon list](weapon_list_genha_ja.md) (Japanese)
+* Leviathan: [tuning](tuning_leviathan.md), [weapon list](weapon_list_leviathan_ja.md) (Japanese)
+* YUKI: [tuning](tuning_yuki.md), [weapon list](weapon_list_yuki_ja.md) (Japanese)
+* Moribito: [weapon list](weapon_list_moribito_ja.md) (Japanese)
 
 ### Disclaimer
 
