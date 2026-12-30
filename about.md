@@ -11,7 +11,7 @@
 
 BFE の機体「透」「ゲンハ」「リヴァイアサン」「YUKI」とジンキの「モリビト」を BSX の自機として使えるようにし、この 5 機が敵として出る地獄ステージを追加する MOD です。
 
-* 機体選択画面では、村正の次にモリビト、透、ゲンハ、リヴァイアサン、YUKI の順で並んでいます。
+* 機体選択画面では、村正の次にモリビト、透、ゲンハが並んでいます。リヴァイアサンと YUKI は、上から 4 段目の左から 2 番目と 3 番目にいます。
 * モリビト以外の 4 機の見た目、エフェクト、効果音、ボイスは BFE のものです。原作の動きをできるだけ再現したうえで、BSX で遊びやすいように調整しています。
 * モリビトは、[NeXAS_DX](https://github.com/Karaik/NeXAS_DX) の移植を収録しています。技の数値は [DX_MOD_PAC](https://github.com/Karaik/DX_MOD_PAC) の JINKI強化版.pac 相当です。
 * 追加機体は新しい機体の枠を使うため、`dinput8.dll` が無いと、選んだときにゲームが閉じます。
@@ -83,7 +83,7 @@ BFE の機体「透」「ゲンハ」「リヴァイアサン」「YUKI」とジ
 
 This mod adds **Tooru**, **Genha**, **Leviathan** and **YUKI** from BFE and **Moribito** from JINKI as playable mechs in BSX, plus Hell mode stages where these 5 mechs appear as enemies.
 
-* On the mech select screen, Moribito, Tooru, Genha, Leviathan and YUKI come right after Muramasa, in that order.
+* On the mech select screen, Moribito, Tooru and Genha come right after Muramasa. Leviathan and YUKI are second and third from the left in the fourth row.
 * Except for Moribito, the mechs' visuals, effects, sound effects and voices come from BFE. Their BFE movement is reproduced as closely as possible, then tuned to play well in BSX.
 * Moribito: This is the port from [NeXAS_DX](https://github.com/Karaik/NeXAS_DX). Move values are equivalent to JINKI強化版.pac (enhanced) in [DX_MOD_PAC](https://github.com/Karaik/DX_MOD_PAC).
 * The added mechs use new mech slots, so without `dinput8.dll` the game closes when you pick one.
