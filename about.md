@@ -45,6 +45,7 @@ BFE の機体「透」「ゲンハ」「リヴァイアサン」「YUKI」とジ
 * 111 は、BFE の地獄モードの最後のステージを再現したものです。
 * 透、ゲンハ、リヴァイアサン、YUKI の敵としての動きは、BFE の AI を移植し、BSX に合わせて調整しています。
 * 追加したマップは、練習モードのマップ変更には出ません。
+* 5 機は、サバイバルとアリーナにも敵として出ます。
 
 ### 既知の不具合
 
@@ -115,6 +116,7 @@ They are at the end of the Hell mode list and can be selected from the start. 6 
 | 111 | A Nightmare in the Electronic World | ∞ | Leviathan, Tooru, YUKI | music and map |
 
 * 111 recreates the last stage of BFE's Hell mode.
+* The 5 mechs also appear as enemies in Survival and Arena.
 * As enemies, Tooru, Genha, Leviathan and YUKI use their BFE AI, ported and tuned for BSX.
 * The added maps do not appear in the map list of the practice mode.
 
