@@ -30,8 +30,10 @@ BFE ではプレイヤーが使えない機体のため、守るべき原作の�
 | 闇 | 黒いバリアにも当たりがある。弾に当たった敵を少しだけ引き寄せる |
 | 魂 | 弾が壁を通り抜け、早めに爆発する |
 | 糸 | 太く、敵を強く押す。撃った後はほとんど向きを変えない |
-| 無、夢 | 敵の高さに合わせてワープする（夢は敵より高い位置） |
-| 幻、揺 | 空中で出しても、地上へワープする |
+| 無 | 敵と同じくらいの高さへワープする。近い敵からは離れ、遠い敵には近づいて、射撃に向いた間合いを取る |
+| 幻 | 空中で出しても、地上へワープする。近い敵からは離れ、遠い敵には近づく |
+| 夢 | 敵より高い位置へワープする。敵に近すぎるときは、少し離れた位置に出る |
+| 揺 | 横には動かず、敵と同じ高さへワープする。真横に撃つ技につなげやすい |
 | 永遠の世界（FC） | 画面の外の遠くにいる敵も引き寄せる。敵が範囲に入ると画面が止まり、一撃を与える。どの敵が範囲に入っても発動する |
 | 安らぎの歌（FC） | 溜めの間は暗くなる。撃つ方向は、技を出した瞬間に決まる |
 | 輪廻（FC） | 弾がステージの端でも爆発する |
@@ -70,8 +72,10 @@ Leviathan cannot be played in BFE, so there are no original combos to preserve. 
 | 闇 (Darkness) | The black barrier also hits. Enemies hit by the shots are pulled in slightly |
 | 魂 (Soul) | Shots pass through walls and explode sooner |
 | 糸 (Thread) | Thick beams that push the enemy hard. Barely turns after firing |
-| 無 (Nothing), 夢 (Dream) | Warp to match the enemy's height (夢 goes above the enemy) |
-| 幻 (Illusion), 揺 (Sway) | Warp to the ground even when used in the air |
+| 無 (Nothing) | Warps to about the enemy's height. Backs away from a close enemy and closes in on a far one, to a good distance for shooting |
+| 幻 (Illusion) | Warps to the ground even when used in the air. Backs away from a close enemy and closes in on a far one |
+| 夢 (Dream) | Warps above the enemy. If the enemy is too close, appears a little farther away |
+| 揺 (Sway) | Warps to the enemy's height without moving sideways. Sets up moves that fire straight ahead |
 | 永遠の世界 (Eternal World, FC) | Pulls in enemies even from far off screen. When an enemy enters the range, the screen stops and one big hit lands. Any enemy in range triggers it |
 | 安らぎの歌 (Song of Peace, FC) | The screen darkens during the charge. The direction is fixed when you start the move |
 | 輪廻 (Samsara, FC) | Shots also explode at the edge of the stage |

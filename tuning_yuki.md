@@ -13,7 +13,7 @@ BFE ではプレイヤーが使えない機体のため、守るべき原作の�
 **機体**
 
 * **HP**: 400（透は 500）。
-* **ダッシュ**: 黛由紀江の機体を元にした性能です。ノーマルダッシュは遅くしています。
+* **ダッシュ**: 黛由紀江の機体を元にした性能です。ノーマルダッシュは少し遅くしています。
 
 **ダメージ**
 
@@ -34,7 +34,7 @@ BFE ではプレイヤーが使えない機体のため、守るべき原作の�
 | 停滞機雷、近づくと動く地雷、コロコロボム | 上昇、下降、サーチダッシュの勢いを残して置ける |
 | 近づくと動く地雷 | 大きくし、赤く点滅する |
 | コロコロボム | 大きくし、転がる速さを遅くした |
-| 対空手榴弾、超爆発手榴弾（FC） | 敵の高さへ飛ぶ。対空手榴弾は、ゆっくりめに飛ぶ |
+| 対空手榴弾、超爆発手榴弾（FC） | 敵の高さへ飛ぶ。対空手榴弾は、少しだけゆっくり飛ぶ |
 | フレアノヴァ（FC） | 発生から終わりまで 4 ブロックの装甲が付く |
 | 超爆発手榴弾（FC） | 直撃が敵の装甲を大きく削る |
 | フレアノヴァ、超爆発手榴弾（FC） | 当たったときだけ、次の武装でキャンセルできる |
@@ -52,7 +52,7 @@ YUKI cannot be played in BFE, so there are no original combos to preserve. The s
 **Mech**
 
 * **HP**: 400 (Tooru has 500).
-* **Dashes**: based on Yukie Mayuzumi's mech, with a slower normal dash.
+* **Dashes**: based on Yukie Mayuzumi's mech, with a slightly slower normal dash.
 
 **Damage**
 
@@ -73,7 +73,7 @@ YUKI cannot be played in BFE, so there are no original combos to preserve. The s
 | Stationary Mines, Proximity Mine, Rolling Bomb | Keep your rising, falling or search-dash momentum while placing them |
 | Proximity Mine | Bigger, and blinks red |
 | Rolling Bomb | Bigger, and rolls more slowly |
-| Anti-Air Grenade, Super Explosive Grenade (FC) | Fly to the enemy's height. Anti-Air Grenade flies a little slowly |
+| Anti-Air Grenade, Super Explosive Grenade (FC) | Fly to the enemy's height. Anti-Air Grenade flies slightly slower |
 | Flare Nova (FC) | 4 blocks of armor from start to finish |
 | Super Explosive Grenade (FC) | A direct hit removes a lot of the enemy's armor |
 | Flare Nova, Super Explosive Grenade (FC) | Can be canceled into another weapon only on hit |

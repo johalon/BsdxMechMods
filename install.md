@@ -39,6 +39,7 @@ v2.0.0 で遊んだ透とゲンハの成績・装備は、v3.0.0 には引き継
 * **リプレイ**: 技の調整が変わるため、MOD を更新すると、追加機体が出る前のリプレイは正しく再生できなくなります。
 * **ほかの MOD**: `Update3.pac` や `dinput8.dll` を使うほかの MOD とは、いっしょに使えません（同じ名前のファイルを上書きしてしまうため）。
 * **セーブ**: `dinput8.dll` は、ゲームがセーブするときに、増やした機体の枠の分をセーブの末尾に書き足します。MOD を外して遊ぶときは、先に `Save` フォルダを丸ごとバックアップしてください。**MOD なしで起動して終了すると、追加機体の成績・装備はセーブから消えます。** その次に起動すると、ゲームが自動で作る控え（`ConfigOK.dat`）からも消えます。元からある機体の分は消えません。
+* **機体情報**: ゲームは、機体情報の一覧をどこまで下げたかをセーブに残します。追加機体の所まで下げたまま MOD を外したり v2.0.0 に戻したりすると、機体情報を開いたときにゲームが落ちることがあります。外す前に、一覧をいちばん上に戻して閉じ、ゲームを普通に終了してください。もう落ちるようになった人は、v3.0.0 の 3 つのファイルを入れ直して、同じようにすれば直ります。
 
 ### `dinput8.dll` を自分でビルドする
 
@@ -61,7 +62,7 @@ build_msvc.bat 出力フォルダ
 
 | ファイル | SHA-256 |
 |---|---|
-| `Update3.pac` | `C9A76A8746FFDC2F44EC8E7041C0843D3E2C9AAE2FAD3BD3A414B279A6F6BCFE` |
+| `Update3.pac` | `10A28ECB48E8C325A63F55C9C132FC1E2D70E053A76E1018824CDF51B2F2306E` |
 | `dinput8.dll` | `BA3AD7F3636B77B410BF7F16516FE0BD1F0CA29671ACA4FA1C083FF41EFCB993` |
 
 ---
@@ -100,6 +101,7 @@ Tooru's and Genha's records and loadouts from v2.0.0 do not carry over to v3.0.0
 * **Replays**: moves get retuned, so after you update the mod, older replays with any of the added mechs will not play back correctly.
 * **Other mods**: it cannot be used together with another mod that also uses `Update3.pac` or `dinput8.dll` (the files would overwrite each other).
 * **Saves**: when the game saves, `dinput8.dll` appends the data for the extra mech slots to the end of the save. Before you play without the mod, back up the whole `Save` folder. **If you start and quit the game without the mod, the added mechs' records and loadouts are removed from the save.** The next start removes them from the copy the game keeps (`ConfigOK.dat`) as well. The original mechs' data stays.
+* **Machine Data**: the game saves how far you scrolled the Machine Data list. If you leave it scrolled down to the added mechs and then remove the mod or go back to v2.0.0, the game may crash when you open Machine Data. Before removing the mod, scroll the list to the top, close it and quit the game normally. If it already crashes, put the 3 files of v3.0.0 back and do the same.
 
 ### Building `dinput8.dll` yourself
 
