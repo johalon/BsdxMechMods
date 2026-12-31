@@ -40,11 +40,12 @@ BSX MOD の透について、原作から変えた点です。[README](README.md
 | スウィングワイヤー | 慣性が残る。空中で出すと上昇する |
 | スプレッドパンチ | 跳ね返った後、機体 1 つぶん落ちるまで技が続き、その間 EX キャンセルできる。広がるエネルギーに当たった空中の敵は少し上がる |
 | シールド | ダッシュ中に出すと甲のように滑る |
-| ホーミングミサイル | 甲くらい敵の高さを追う。空中の敵は当たったその場でふわっと漂う。威力と最低値は控えめ |
+| ホーミングミサイル | 甲くらい敵の高さを追う。空中の敵は当たったその場でふわっと漂う。ダウン中の敵には当たらない。威力と最低値は控えめ |
 | DDミサイル、グラルパトン（FC） | 時間で爆発せず、着地か敵に当たるまで落ちる。落下中の直撃が強い。DDミサイルは高く上がる |
 | マルチプルミサイル | ミサイル本体は、ダウン中の敵に当たらない |
 | 火炎放射器 | 当たり判定の上下の幅を、見た目に合わせて約半分に |
-| ラインレーザー | 照射中も敵のほうへ向く |
+| ラインレーザー | 照射中も、ゆっくり敵のほうへ向く（真のラインレーザーと同じ速さ） |
+| 浮遊機雷 | ダウン中の敵に当たらない |
 | サテライトレーザー | 警告音と予告線が 8 本出てから、線と同じ位置にビームが降る。ビームが甲と同じく敵に乗る |
 | リバースフィールド | 場が出ている間ずっと当たる |
 | ガトリングビット、レーザービット | 敵の近くを回り、敵の高さに合わせて動く。レーザービットの威力と最低値は控えめ |
@@ -54,7 +55,7 @@ BSX MOD の透について、原作から変えた点です。[README](README.md
 | フォトンブラスター | 小さい段階の弾が壁で爆発せず、時間で次の段階へ進む。エリアの外へ出ない |
 | マインスイーパ | 撃ち終わりの硬直も武装でキャンセルできる |
 | 月華衝、T・K・O、インペリアルファイナル、キャノンブレイカー | 演出（カメラ、暗転、スロー、拘束）を見やすく |
-| ギガンテックフィールド | 場を大きくし、敵を押し出しにくく |
+| ギガンテックフィールド | 場を大きくし、敵を押し出しにくく。最後の爆発だけ当たっても、敵を浮かせる |
 | グラビティフィールド | ボタンを押す長さで吹き飛ばしのタイミングを調整できる。吹き飛ばしの瞬間に短い無敵があり、敵の弾をはじき飛ばす |
 | 対空スプレッドボム | 横は前の勢いを残したまま、技の間は高さを保つ |
 | 波動砲、対空スプレッドボム、サテライトレーザー | 当たったときだけ、次の武装でキャンセルできる |
@@ -100,11 +101,12 @@ Changes from BFE for Tooru. Back to the [README](README.md).
 | Swing Wire | Keeps momentum. Rises when used in the air |
 | Spread Punch | After the bounce, the move lasts until you fall one body height, and you can EX cancel during it. Airborne enemies hit by the spreading energy rise a little |
 | Shield | Slides like Kou's when used during a dash |
-| Homing Missile | Follows the enemy's height like Kou's. Airborne enemies drift in place when hit. Power and minimum damage are modest |
+| Homing Missile | Follows the enemy's height like Kou's. Airborne enemies drift in place when hit. Does not hit downed enemies. Power and minimum damage are modest |
 | DD Missile, Gralpaton (FC) | No timer; falls until it hits the ground or an enemy. The falling direct hit is strong. DD Missile rises high |
 | Multiple Missile | The missiles themselves do not hit downed enemies |
 | Flamethrower | The hitbox is about half as tall, to match the flames |
-| Line Laser | Keeps turning toward the enemy while firing |
+| Line Laser | Slowly keeps turning toward the enemy while firing (as fast as Makoto's Line Laser) |
+| Floating Mine | Does not hit downed enemies |
 | Satellite Laser | A warning sound and 8 guide lines appear first, then beams drop exactly on the lines. Beams ride on the enemy like Kou's |
 | Reverse Field | Hits for as long as the field is out |
 | Gatling Bit, Laser Bit | Circle close to the enemy and follow its height. Laser Bit's power and minimum damage are modest |
@@ -114,7 +116,7 @@ Changes from BFE for Tooru. Back to the [README](README.md).
 | Photon Blaster | The small stage no longer explodes on walls; it moves to the next stage over time. Never leaves the area |
 | Mine Sweeper | The recovery after firing can be canceled with a weapon |
 | Gekka-sho, T.K.O., Imperial Final, Cannon Breaker | Clearer presentation (camera, darkening, slow motion, hold) |
-| Gigantic Field | Bigger field that pushes enemies out less |
+| Gigantic Field | Bigger field that pushes enemies out less. The final explosion launches enemies even if nothing else hit |
 | Gravity Field | How long you hold the button sets when the blast goes off. Brief invincibility at the blast, which also knocks enemy shots away |
 | Anti-Air Spread Bomb | Keeps your horizontal momentum while holding your height during the move |
 | Wave Cannon, Anti-Air Spread Bomb, Satellite Laser | Can be canceled into another weapon only on hit |

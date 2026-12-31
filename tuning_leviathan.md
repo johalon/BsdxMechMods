@@ -22,9 +22,9 @@ BFE ではプレイヤーが使えない機体のため、守るべき原作の�
 |---|---|
 | 星、月 | 当たらなければ、着地の後に大きな隙がある。当たったときは次の武装でキャンセルできる。飛び上がりの間は EX キャンセルできる |
 | 星 | 敵を真下へ叩きつけ、バウンドさせる |
-| 花 | 敵に当たった瞬間に炸裂する |
+| 花 | 敵に当たった瞬間に、子弾を撒きながらの連続攻撃に移り、最後に爆発する |
 | 虹 | 溜めを長くし（60F）、溜めの光球にも当たりを付けた。撃つ方向は、技を出した瞬間に決まる |
-| 雷 | 発射から約 30F は爆発せず、のけぞっていない敵を押すだけ。その後に爆発する |
+| 雷 | 敵に当たると、その場で爆発する。発射から約 30F は、壁や敵の弾に当たっても爆発しない |
 | 光 | 弾は高さ 400px に浮き、真下に予告線が出る |
 | 殻 | 最後に殻がふくらんで破裂する |
 | 闇 | 黒いバリアにも当たりがある。弾に当たった敵を少しだけ引き寄せる |
@@ -32,9 +32,10 @@ BFE ではプレイヤーが使えない機体のため、守るべき原作の�
 | 糸 | 太く、敵を強く押す。撃った後はほとんど向きを変えない |
 | 無、夢 | 敵の高さに合わせてワープする（夢は敵より高い位置） |
 | 幻、揺 | 空中で出しても、地上へワープする |
-| 永遠の世界（FC） | 敵が範囲に入ると画面が止まり、一撃を与える。どの敵が範囲に入っても発動する |
+| 永遠の世界（FC） | 画面の外の遠くにいる敵も引き寄せる。敵が範囲に入ると画面が止まり、一撃を与える。どの敵が範囲に入っても発動する |
 | 安らぎの歌（FC） | 溜めの間は暗くなる。撃つ方向は、技を出した瞬間に決まる |
 | 輪廻（FC） | 弾がステージの端でも爆発する |
+| FC 3 種 | 出した瞬間にその場で止まり、終わるまで慣性やレバーで動かない（安らぎの歌は、撃つ反動で後ろへ下がる） |
 
 * **技の装甲**: 永遠の世界と輪廻は 10 ブロック、安らぎの歌は 5 ブロック、殻は 3 ブロック、闇は 2 ブロックです。
 * **早期廃熱**: 花、雷、光、闇、魂、惑に付けています。
@@ -61,9 +62,9 @@ Leviathan cannot be played in BFE, so there are no original combos to preserve. 
 |---|---|
 | 星 (Star), 月 (Moon) | A long recovery after landing if they miss; on hit you can cancel into another weapon. You can EX cancel while rising |
 | 星 (Star) | Slams the enemy straight down and bounces it |
-| 花 (Flower) | Bursts the moment it hits an enemy |
+| 花 (Flower) | The moment it hits an enemy, goes into a multi-hit attack that scatters small shots, then explodes |
 | 虹 (Rainbow) | Longer charge (60F), and the charging orb also hits. The direction is fixed when you start the move |
-| 雷 (Thunder) | Does not explode for about 30F after firing and only pushes enemies that are not staggered. Explodes after that |
+| 雷 (Thunder) | Explodes on the spot when it hits an enemy. For about 30F after firing, walls and enemy shots do not set it off |
 | 光 (Light) | The shot floats at a height of 400px, with a guide line below it |
 | 殻 (Shell) | The shell swells and bursts at the end |
 | 闇 (Darkness) | The black barrier also hits. Enemies hit by the shots are pulled in slightly |
@@ -71,9 +72,10 @@ Leviathan cannot be played in BFE, so there are no original combos to preserve. 
 | 糸 (Thread) | Thick beams that push the enemy hard. Barely turns after firing |
 | 無 (Nothing), 夢 (Dream) | Warp to match the enemy's height (夢 goes above the enemy) |
 | 幻 (Illusion), 揺 (Sway) | Warp to the ground even when used in the air |
-| 永遠の世界 (Eternal World, FC) | When an enemy enters the range, the screen stops and one big hit lands. Any enemy in range triggers it |
+| 永遠の世界 (Eternal World, FC) | Pulls in enemies even from far off screen. When an enemy enters the range, the screen stops and one big hit lands. Any enemy in range triggers it |
 | 安らぎの歌 (Song of Peace, FC) | The screen darkens during the charge. The direction is fixed when you start the move |
 | 輪廻 (Samsara, FC) | Shots also explode at the edge of the stage |
+| All 3 FCs | Leviathan stops the moment they start and does not move with momentum or the stick until they end (安らぎの歌 pushes it back when it fires) |
 
 * **Armor during moves**: 10 blocks for 永遠の世界 and 輪廻, 5 for 安らぎの歌, 3 for 殻, 2 for 闇.
 * **Early heat release**: 花, 雷, 光, 闇, 魂 and 惑.

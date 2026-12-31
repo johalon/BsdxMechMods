@@ -39,13 +39,13 @@ BFE の機体「透」「ゲンハ」「リヴァイアサン」「YUKI」とジ
 | 107 | 妹・はーれむっ♪ | ∞ | 真、しずか、YUKI、リヴァイアサン | - |
 | 108 | ゲンハ・大好き！ | S | ゲンハ（6 機） | トランス・バイヴレーション |
 | 109 | ギガンティックバトル！ | A | トランキライザー、リヴァイアサン、ノインツェーンほか（自機も敵も巨大化） | - |
-| 110 | サイバースペース終焉の危機 | SS | リヴァイアサン、トランキライザー、ノインツェーン | - |
+| 110 | サイバースペース終焉の危機 | SSS | リヴァイアサン、トランキライザー、ノインツェーン | - |
 | 111 | 電子の世界で悪夢をみた | ∞ | リヴァイアサン、透、YUKI | 運命の皮肉、フォース・アリーナ |
 
 * 111 は、BFE の地獄モードの最後のステージを再現したものです。
 * 透、ゲンハ、リヴァイアサン、YUKI の敵としての動きは、BFE の AI を移植し、BSX に合わせて調整しています。
 * 追加したマップは、練習モードのマップ変更には出ません。
-* 5 機は、サバイバルとアリーナにも敵として出ます。
+* 5 機は、サバイバルとアリーナにも敵として出ます。バルドＥＳの 41 層から先にも、ランダムで現れます。
 
 ### 既知の不具合
 
@@ -112,11 +112,11 @@ They are at the end of the Hell mode list and can be selected from the start. 6 
 | 107 | Little Sister Harem | ∞ | Makoto, Shizuka, YUKI, Leviathan | - |
 | 108 | We Love Genha! | S | Genha (6 in total) | music |
 | 109 | Gigantic Battle! | A | Tranquilizer, Leviathan, Neunzehn and more (you and the enemies are giant) | - |
-| 110 | Cyberspace on the Brink | SS | Leviathan, Tranquilizer, Neunzehn | - |
+| 110 | Cyberspace on the Brink | SSS | Leviathan, Tranquilizer, Neunzehn | - |
 | 111 | A Nightmare in the Electronic World | ∞ | Leviathan, Tooru, YUKI | music and map |
 
 * 111 recreates the last stage of BFE's Hell mode.
-* The 5 mechs also appear as enemies in Survival and Arena.
+* The 5 mechs also appear as enemies in Survival and Arena, and at random in Baldr ES from floor 41.
 * As enemies, Tooru, Genha, Leviathan and YUKI use their BFE AI, ported and tuned for BSX.
 * The added maps do not appear in the map list of the practice mode.
 
