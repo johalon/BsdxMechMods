@@ -94,7 +94,7 @@ Put all 3 in the game folder (where `BaldrSky.exe` is). Starting the game create
 
 Overwrite **all 3 files** in your game folder with the ones from the new zip. If you update only some of them, new records and loadouts of the added mechs may not be saved. If you only had `Update3.pac` from an earlier version, still copy all 3.
 
-Tooru's and Genha's records and loadouts from v2.0.0 do not carry over to v3.0.0 (they stay as Kuroi Sora's and Kagerou Rin's). Set Tooru's and Genha's loadouts again on the equipment screen, and check Kuroi Sora's and Kagerou Rin's as well.
+Tooru's and Genha's records and loadouts from v2.0.0 do not carry over to v3.0.0 (they stay as Black Sora's and Kagerou Rin's). Set Tooru's and Genha's loadouts again on the equipment screen, and check Black Sora's and Kagerou Rin's as well.
 
 ### Other notes
 
